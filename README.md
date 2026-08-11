@@ -1,4 +1,6 @@
-NewsBlur+ (1.4.6)
+
+
+NewsBlur+ (1.5.1)
 =================
 
 A News+ extension for the NewsBlur RSS reading service.
